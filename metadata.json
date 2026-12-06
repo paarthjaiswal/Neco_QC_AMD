@@ -1,0 +1,6 @@
+{
+  "name": "CalibTrack QC",
+  "description": "Factory Quality Inspection Instrument & Calibration Management System for shop-floor metrology tracking, due-date automation, and daily calibration checklists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
